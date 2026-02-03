@@ -1,0 +1,21 @@
+﻿@model DairyManagementSystem.Models.MilkCollection
+
+@{
+    ViewData["Title"] = "Delete Milk Collection";
+}
+
+<h2>Delete Confirmation</h2>
+
+<h4>Are you sure you want to delete this entry?</h4>
+
+<table class="table table-bordered">
+    <tr><th>Farmer</th><td>@Model.Farmer.Name</td></tr>
+    <tr><th>Date</th><td>@Model.Date.ToShortDateString()</td></tr>
+    <tr><th>Amount</th><td>@Model.Amount</td></tr>
+</table>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="MilkCollectionId" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

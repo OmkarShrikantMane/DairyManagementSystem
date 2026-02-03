@@ -1,0 +1,20 @@
+﻿@model DairyManagementSystem.Models.MilkCollection
+
+@{
+    ViewData["Title"] = "Milk Collection Details";
+}
+
+<h2>Milk Collection Details</h2>
+
+<table class="table table-bordered">
+    <tr><th>Farmer</th><td>@Model.Farmer.Name</td></tr>
+    <tr><th>Date</th><td>@Model.Date.ToShortDateString()</td></tr>
+    <tr><th>Session</th><td>@Model.Session</td></tr>
+    <tr><th>Quantity</th><td>@Model.Quantity</td></tr>
+    <tr><th>Fat</th><td>@Model.Fat</td></tr>
+    <tr><th>Rate</th><td>@Model.Rate</td></tr>
+    <tr><th>Amount</th><td><strong>@Model.Amount</strong></td></tr>
+</table>
+
+<a asp-action="Edit" asp-route-id="@Model.MilkCollectionId" class="btn btn-warning">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back</a>

@@ -1,0 +1,52 @@
+﻿@model DairyManagementSystem.Models.MilkCollection
+
+<h2>Add Milk Collection</h2>
+
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="All" class="text-danger"></div>
+    <div class="form-group">
+        <label>Farmer</label>
+        <select asp-for="FarmerId" class="form-control"
+                asp-items="ViewBag.Farmers">
+            <option value="">-- Select Farmer --</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Date</label>
+        <input asp-for="Date" type="date" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Session</label>
+        <select asp-for="Session" class="form-control">
+            <option>Morning</option>
+            <option>Evening</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Quantity</label>
+        <input asp-for="Quantity" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Fat</label>
+        <input asp-for="Fat" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Rate</label>
+        <input asp-for="Rate" class="form-control" />
+    </div>
+
+    <br />
+    <button type="submit" class="btn btn-success">Save</button>
+</form>
+<script>
+    function calculateAmount() {
+        let qty = parseFloat(document.getElementById("Quantity").value) || 0;
+        let rate = parseFloat(document.getElementById("Rate").value) || 0;
+        document.getElementById("Amount").value = (qty * rate).toFixed(2);
+    }
+</script>

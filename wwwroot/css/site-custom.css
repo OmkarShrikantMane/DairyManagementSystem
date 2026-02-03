@@ -1,0 +1,116 @@
+﻿/* ===== GLOBAL ===== */
+body {
+    background-color: #f8f9fa;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    border-bottom: 3px solid #0d6efd;
+}
+
+/* ===== PAGE HEADINGS ===== */
+h2 {
+    font-weight: 600;
+    color: #333;
+}
+
+/* ===== CARDS (Dashboard) ===== */
+.card {
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+/* ===== TABLE ===== */
+.table th {
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #e9f2ff;
+    cursor: pointer;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    border-radius: 8px;
+}
+
+/* ===== FORMS ===== */
+.form-control, .form-select {
+    border-radius: 8px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #fff;
+    border-top: 1px solid #ddd;
+}
+/* ===== DASHBOARD STAT CARDS ===== */
+.stat-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+    .stat-card.blue {
+        border-left: 6px solid #0d6efd;
+    }
+
+    .stat-card.green {
+        border-left: 6px solid #198754;
+    }
+
+    .stat-card.orange {
+        border-left: 6px solid #fd7e14;
+    }
+
+
+    .stat-card:hover {
+        transform: translateY(-6px);
+    }
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+}
+
+.stat-info p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.stat-info h2 {
+    margin: 0;
+    font-weight: 700;
+}
+.modern-table {
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+    .modern-table thead {
+        background: #f8f9fa;
+    }
+
+    .modern-table tbody tr:hover {
+        background-color: #f1f7ff;
+        transition: 0.2s;
+    }

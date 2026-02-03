@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h2 class="mb-4">📊 Dashboard</h2>
+
+<div class="row">
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="stat-card blue">
+                <small>Total Farmers</small>
+                <h2>@ViewBag.TotalFarmers</h2>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="stat-card green">
+                <small>Today's Milk (Liters)</small>
+                <h2>@ViewBag.TodayMilk</h2>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="stat-card orange">
+                <small>Today's Amount (₹)</small>
+                <h2>₹ @ViewBag.TodayAmount</h2>
+            </div>
+        </div>
+
+    </div>
+
+
+
+</div>
